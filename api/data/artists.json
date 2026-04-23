@@ -1,0 +1,52 @@
+{
+  "artists": [
+    {
+      "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+      "name": "Kendrick Lamar",
+      "country": "US",
+      "hometown": "Compton",
+      "gender": "male",
+      "birthday": "1987-06-17",
+      "tags": [
+        "hip hop",
+        "conscious hip hop",
+        "jazz rap",
+        "west coast hip hop",
+        "hardcore hip hop"
+      ]
+    },
+    {
+      "id": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+      "name": "Arctic Monkeys",
+      "country": "GB",
+      "hometown": "High Green",
+      "gender": "n/a",
+      "birthday": "2002",
+      "tags": [
+        "indie rock",
+        "alternative rock",
+        "garage rock revival",
+        "post-punk revival",
+        "british"
+      ]
+    },
+    {
+      "id": "bf24ca37-25f4-4e34-9aec-460b94364cfc",
+      "name": "Shakira",
+      "country": "CO",
+      "hometown": "Barranquilla",
+      "gender": "female",
+      "birthday": "1977-02-02",
+      "tags": ["pop", "pop rock", "latin pop", "latin", "rock"]
+    },
+    {
+      "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+      "name": "ABBA",
+      "country": "SE",
+      "hometown": "Stockholm",
+      "gender": "n/a",
+      "birthday": "1972-09",
+      "tags": ["pop", "disco", "europop", "glam rock", "pop rock"]
+    }
+  ]
+}
